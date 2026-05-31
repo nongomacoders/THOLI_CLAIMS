@@ -1,0 +1,302 @@
+﻿"Provider","Primary","Beneficiary","Beneficiary Code","Status Code","Claimed Amount","Paid Amount","Date","Claim Number","Tarrif Code","Remark Code","Amount Charged","Scheme Rate Amount","Paid to Healthcare Professional","Paid to You","Member's Portion","Status Code"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","1601.87","2024-07-16","8555649478","718468: NAVALPRO CR","Not available","505.37","505.37","505.37","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","1601.87","2024-07-16","8555649478","714662: REDILEV","Not available","153.94","92.36","92.36","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","1601.87","2024-07-16","8555649478","714663: REDILEV","Not available","281.47","168.88","168.88","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","1601.87","2024-07-16","8555649478","3007756: PARTID","Not available","330.05","198.03","198.03","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","1601.87","2024-07-16","8555649478","710388: DYNA-LAMOTRIGINE","Not available","189.19","189.19","189.19","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","1601.87","2024-07-16","8555649478","721545: CLONAM","Not available","132.21","132.21","132.21","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","1601.87","2024-07-16","8555649478","718466: NAVALPRO CR","Not available","315.83","315.83","315.83","","","READYTOPAY"
+"Mrs SEBENZILE MPANZA","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","652.36","0","2024-07-01","8556623273","205: Social worker consultation, counselling","9760:
+                  Service not authorised","652.36","","","","","REJECTED"
+"Dr ASHLEY MURUGAN","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","427.7","2024-07-01","8565345258","0109:  At hospital or nursing home","Not available","427.7","427.7","427.7","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","718468: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","63.86","63.86","63.86","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","718466: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","38.58","38.58","38.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","710387: DYNA-LAMOTRIGINE","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","30.05","30.05","30.05","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","703459: OMEZ","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","24.5","24.5","24.5","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.59","3.59","3.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","15.96","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.69","1.69","1.69","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564428153","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","1.84","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564428153","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","6.51","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564428153","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","15.96","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564428153","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","0.85","0.85","0.85","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564428153","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","1.84","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564428153","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.58","3.58","3.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-03","8564428153","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","6.51","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-03","8564428153","434786: PRIMAPORE 60MM X 83MM 3S","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","4.89","4.89","4.89","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-1601.87","2024-07-16","232239703","718468: NAVALPRO CR","531:
+                  This claim line has been reversed","-505.37","-505.37","-505.37","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-1601.87","2024-07-16","232239703","714662: REDILEV","531:
+                  This claim line has been reversed","-153.94","-92.36","-92.36","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-1601.87","2024-07-16","232239703","714663: REDILEV","531:
+                  This claim line has been reversed","-281.47","-168.88","-168.88","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-1601.87","2024-07-16","232239703","3007756: PARTID","531:
+                  This claim line has been reversed","-330.05","-198.03","-198.03","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-1601.87","2024-07-16","232239703","710388: DYNA-LAMOTRIGINE","531:
+                  This claim line has been reversed","-189.19","-189.19","-189.19","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-1601.87","2024-07-16","232239703","721545: CLONAM","531:
+                  This claim line has been reversed","-132.21","-132.21","-132.21","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-1601.87","2024-07-16","232239703","718466: NAVALPRO CR","531:
+                  This claim line has been reversed","-315.83","-315.83","-315.83","","","READYTOPAY"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1354","0","2024-07-17","8564043518","4233: Metabolites (pharmacological/drugs abuse","8600:
+                  No benefit for service rendered","677","","","","","REJECTED"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1354","0","2024-07-17","8564043518","4233: Metabolites (pharmacological/drugs abuse","8600:
+                  No benefit for service rendered","677","","","","","REJECTED"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","275.4","0","2024-07-17","8564041848","4370: Drug level in biological fluid","8600:
+                  No benefit for service rendered","137.7","","","","","REJECTED"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","275.4","0","2024-07-17","8564041848","4370: Drug level in biological fluid","8600:
+                  No benefit for service rendered","137.7","","","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","718468: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","63.86","63.86","63.86","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","718466: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","38.58","38.58","38.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","710387: DYNA-LAMOTRIGINE","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","30.05","30.05","30.05","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","703459: OMEZ","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","24.5","24.5","24.5","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.59","3.59","3.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","15.96","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.69","1.69","1.69","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-01","8564491435","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","1.84","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564491435","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","6.51","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564491435","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","15.96","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564491435","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","0.85","0.85","0.85","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564491435","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","1.84","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-02","8564491435","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.58","3.58","3.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-03","8564491435","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","6.51","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","220.20000000000002","2024-07-03","8564491435","434786: PRIMAPORE 60MM X 83MM 3S","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","4.89","4.89","4.89","","","READYTOPAY"
+"Dr ASHLEY MURUGAN","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","933.9999999999999","741.3","2024-07-17","8558864265","0190: New and established patient","Not available","741.3","741.3","741.3","","","READYTOPAY"
+"Dr ASHLEY MURUGAN","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","933.9999999999999","741.3","2024-07-17","8558864265","1232: Without effort.","9909:
+                  Procedures","158.8","0","0","","","READYTOPAY"
+"Dr ASHLEY MURUGAN","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","933.9999999999999","741.3","2024-07-17","8558864265","0201: Cost of material and medicines","9909:
+                  Procedures","0","0","0","","","READYTOPAY"
+"Dr ASHLEY MURUGAN","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","933.9999999999999","741.3","2024-07-17","8558864265","140813: ELECTRODE ECG PRE GELLED HEALTHEASE ADUL","9909:
+                  Procedures","33.9","0","0","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","709.28","2024-07-09","8554926284","714663: REDILEV","Not available","281.47","168.88","168.88","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","709.28","2024-07-09","8554926284","3007756: PARTID","8547:
+                  Benefit amount not provided/loaded","330.05","0","0","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","709.28","2024-07-09","8554926284","718466: NAVALPRO CR","Not available","315.83","315.83","315.83","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","709.28","2024-07-09","8554926284","710388: DYNA-LAMOTRIGINE","8547:
+                  Benefit amount not provided/loaded","189.19","0","0","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","709.28","2024-07-09","8554926284","718468: NAVALPRO CR","9909:
+                  Procedures","505.37","0","0","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","709.28","2024-07-09","8554926284","721545: CLONAM","Not available","132.21","132.21","132.21","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1908.06","709.28","2024-07-09","8554926284","714662: REDILEV","Not available","153.94","92.36","92.36","","","READYTOPAY"
+"DRS SIDDI GANIE INCORPORATED","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","299.39","2024-07-07","8559305140","0109:  At hospital or nursing home","Not available","427.7","299.39","299.39","","","READYTOPAY"
+"Dr ASHLEY MURUGAN","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","427.7","2024-07-03","8565345275","0109:  At hospital or nursing home","Not available","427.7","427.7","427.7","","","READYTOPAY"
+"DRS SIDDI GANIE INCORPORATED","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","299.39","2024-07-05","8559305138","0109:  At hospital or nursing home","Not available","427.7","299.39","299.39","","","READYTOPAY"
+"DRS SIDDI GANIE INCORPORATED","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","299.39","2024-07-03","8559305136","0109:  At hospital or nursing home","Not available","427.7","299.39","299.39","","","READYTOPAY"
+"DRS SIDDI GANIE INCORPORATED","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","299.39","2024-07-01","8559305134","0109:  At hospital or nursing home","Not available","427.7","299.39","299.39","","","READYTOPAY"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","115.4","92.32","2024-07-24","8556956374","3805: Prothrombin index.","Not available","65.9","52.72","52.72","","","READYTOPAY"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","115.4","92.32","2024-07-24","8556956374","3806: Therapeutic drug level -  Dosage","Not available","49.5","39.6","39.6","","","READYTOPAY"
+"Dr ASHLEY MURUGAN","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","427.7","2024-07-02","8565345282","0109:  At hospital or nursing home","Not available","427.7","427.7","427.7","","","READYTOPAY"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","005: Individual Consultation 5-15 minutes","9760:
+                  Service not authorised","116.7","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","551139: GLOVE DISPOSABLE A GLOVE NON STERILE LAR","9760:
+                  Service not authorised","21.05","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","262495: APRON PLASTIC DISP TEARABLE HEADER CARD","9760:
+                  Service not authorised","4.92","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","871907: D-GERM","9760:
+                  Service not authorised","17.49","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","871893: BIOSCRUB","9760:
+                  Service not authorised","39.69","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","563138: PACK DRESSING TRAY 210MM X 210MM","9760:
+                  Service not authorised","83.94","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","802344: STERILE WATER FOR IRR 1000ML AFB7114","9760:
+                  Service not authorised","40.37","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","605068: LINEN SAVER 6PLY 510MM X 650MM","9760:
+                  Service not authorised","8.73","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","434488: SWAB GAUZE 8 PLY 5S 100MM X 100MM","9760:
+                  Service not authorised","8.85","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","695985: STITCH CUTTERS SHORT","9760:
+                  Service not authorised","5.87","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","301: Consumables used","402:
+                  Stale claim line condoned.","0","","","","","REJECTED"
+"Mrs NOKUTHULA CEBEKHULU","WINNIEFRIDA ZANELE ZULU","GLADMAN THOLUMUZI ZULU","03","active","483.33000000000004","0","2024-07-02","8558856997","706493: BACTROBAN TOPICAL","9760:
+                  Service not authorised","135.72","","","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","718468: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","63.86","63.86","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","718466: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","38.58","38.58","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","710387: DYNA-LAMOTRIGINE","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","30.05","30.05","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","703459: OMEZ","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","24.5","24.5","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.59","3.59","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.69","1.69","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8563603479","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8563603479","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8563603479","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8563603479","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","0.85","0.85","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8563603479","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8563603479","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.58","3.58","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-03","8563603479","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-03","8563603479","434786: PRIMAPORE 60MM X 83MM 3S","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","4.89","4.89","0","","","REJECTED"
+"MEDI-PAK PHARMACY","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","2872.03","0","2024-07-03","8554201913","714664: REDILEV","2266:
+                  Please submit claim to PHA","808.51","","","","","REJECTED"
+"MEDI-PAK PHARMACY","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","2872.03","0","2024-07-03","8554201913","818682: EPILIM CR","2266:
+                  Please submit claim to PHA","884.06","","","","","REJECTED"
+"MEDI-PAK PHARMACY","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","2872.03","0","2024-07-03","8554201913","704380: EPITEC","2266:
+                  Please submit claim to PHA","195.87","","","","","REJECTED"
+"MEDI-PAK PHARMACY","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","2872.03","0","2024-07-03","8554201913","779660: TEGRETOL CR","2266:
+                  Please submit claim to PHA","693.13","","","","","REJECTED"
+"MEDI-PAK PHARMACY","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","2872.03","0","2024-07-03","8554201913","761087: RIVOTRIL","2266:
+                  Please submit claim to PHA","109.75","","","","","REJECTED"
+"MEDI-PAK PHARMACY","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","2872.03","0","2024-07-03","8554201913","816787: ATIVAN SL","2266:
+                  Please submit claim to PHA","180.71","","","","","REJECTED"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8101: Full mouth examination","Not available","280.2","280.2","280.2","","","READYTOPAY"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8109: Infection control","Not available","25.2","25.2","25.2","","","READYTOPAY"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8109: Infection control","Not available","25.2","25.2","25.2","","","READYTOPAY"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8110: Provision of sterilised and wrapped inst","Not available","65.1","65.1","65.1","","","READYTOPAY"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8159: Scaling and polishing.","Not available","338.2","338.2","338.2","","","READYTOPAY"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8107: Intra-oral radiographs","Not available","113.5","113.5","113.5","","","READYTOPAY"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8107: Intra-oral radiographs","Not available","113.5","113.5","113.5","","","READYTOPAY"
+"Dr KASHMIRA MAKAN","WINNIEFRIDA ZANELE ZULU","WINNIEFRIDA ZANELE ZULU","00","active","1074.3999999999999","1074.3999999999999","2024-07-04","8564040381","8107: Intra-oral radiographs","Not available","113.5","113.5","113.5","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1142.6","1142.6","2024-07-16","8555682344","710388: DYNA-LAMOTRIGINE","Not available","189.19","189.19","189.19","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1142.6","1142.6","2024-07-16","8555682344","718468: NAVALPRO CR","Not available","505.37","505.37","505.37","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1142.6","1142.6","2024-07-16","8555682344","718466: NAVALPRO CR","Not available","315.83","315.83","315.83","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","1142.6","1142.6","2024-07-16","8555682344","721545: CLONAM","Not available","132.21","132.21","132.21","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","718468: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","63.86","63.86","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","718466: NAVALPRO CR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","38.58","38.58","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","710387: DYNA-LAMOTRIGINE","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","30.05","30.05","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","703459: OMEZ","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","24.5","24.5","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.59","3.59","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.69","1.69","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-01","8564131784","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8564131784","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8564131784","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","15.96","15.96","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8564131784","555522: CONSUMABLE NON SPECIFIC","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","0.85","0.85","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8564131784","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","1.84","1.84","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-02","8564131784","721545: CLONAM","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","3.58","3.58","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-03","8564131784","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","6.51","6.51","0","","","REJECTED"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","220.21","0","2024-07-03","8564131784","434786: PRIMAPORE 60MM X 83MM 3S","2023:
+                  Diagnosis code is a PMB, please provide supporting documentation","4.89","4.89","0","","","REJECTED"
+"Mrs LEANDI DALING","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","522.3","0","2024-07-03","8555068843","501: Treatment in nursing home or facilities","Not available","139.3","139.3","0","0","0","REJECTED"
+"Mrs LEANDI DALING","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","522.3","0","2024-07-03","8555068843","201: Observation and screening.","Not available","104.6","104.6","0","0","0","REJECTED"
+"Mrs LEANDI DALING","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","522.3","0","2024-07-03","8555068843","311: On level two (30 minutes).","Not available","278.4","278.4","0","0","0","REJECTED"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","275.4","0","2024-07-17","8564228611","4370: Drug level in biological fluid","8600:
+                  No benefit for service rendered","137.7","","","","","REJECTED"
+"DRS DIETRICH B E AND PARTNERS","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","275.4","0","2024-07-17","8564228611","4370: Drug level in biological fluid","8600:
+                  No benefit for service rendered","137.7","","","","","REJECTED"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-709.28","2024-07-09","231894493","714663: REDILEV","531:
+                  This claim line has been reversed","-281.47","-168.88","-168.88","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-709.28","2024-07-09","231894493","3007756: PARTID","531:
+                  This claim line has been reversed","-330.05","0","0","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-709.28","2024-07-09","231894493","718466: NAVALPRO CR","531:
+                  This claim line has been reversed","-315.83","-315.83","-315.83","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-709.28","2024-07-09","231894493","710388: DYNA-LAMOTRIGINE","531:
+                  This claim line has been reversed","-189.19","0","0","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-709.28","2024-07-09","231894493","718468: NAVALPRO CR","531:
+                  This claim line has been reversed","-505.37","0","0","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-709.28","2024-07-09","231894493","721545: CLONAM","531:
+                  This claim line has been reversed","-132.21","-132.21","-132.21","","","READYTOPAY"
+"PHARMACY DIRECT","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-1908.06","-709.28","2024-07-09","231894493","714662: REDILEV","531:
+                  This claim line has been reversed","-153.94","-92.36","-92.36","","","READYTOPAY"
+"DRS SIDDI GANIE INCORPORATED","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","299.39","2024-07-06","8559305139","0109:  At hospital or nursing home","Not available","427.7","299.39","299.39","","","READYTOPAY"
+"MEDI-PAK PHARMACY","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","421.42","252.85","2024-07-26","8557057322","712493: DEGRANOL","Not available","421.42","252.85","252.85","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","718468: NAVALPRO CR","531:
+                  This claim line has been reversed","-63.86","-63.86","-63.86","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","718466: NAVALPRO CR","531:
+                  This claim line has been reversed","-38.58","-38.58","-38.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","710387: DYNA-LAMOTRIGINE","531:
+                  This claim line has been reversed","-30.05","-30.05","-30.05","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","703459: OMEZ","531:
+                  This claim line has been reversed","-24.5","-24.5","-24.5","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","721545: CLONAM","531:
+                  This claim line has been reversed","-3.59","-3.59","-3.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","531:
+                  This claim line has been reversed","-15.96","-15.96","-15.96","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","555522: CONSUMABLE NON SPECIFIC","531:
+                  This claim line has been reversed","-1.69","-1.69","-1.69","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-01","236597523","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","531:
+                  This claim line has been reversed","-1.84","-1.84","-1.84","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-02","236597523","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","531:
+                  This claim line has been reversed","-6.51","-6.51","-6.51","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-02","236597523","1032609: GLOVE NITRILE EXAMINATION JEHU ANTI MICR","531:
+                  This claim line has been reversed","-15.96","-15.96","-15.96","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-02","236597523","555522: CONSUMABLE NON SPECIFIC","531:
+                  This claim line has been reversed","-0.85","-0.85","-0.85","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-02","236597523","1123523: MASK FACE SURGICAL JEHU DISPOSABLE 3PLY","531:
+                  This claim line has been reversed","-1.84","-1.84","-1.84","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-02","236597523","721545: CLONAM","531:
+                  This claim line has been reversed","-3.58","-3.58","-3.58","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-03","236597523","1103766: LINEN SAVER UNDERPAD JEHU SAP 510MM X 65","531:
+                  This claim line has been reversed","-6.51","-6.51","-6.51","","","READYTOPAY"
+"MELOMED RICHARDS BAY PTY LTD","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","-220.21","-220.20000000000002","2024-07-03","236597523","434786: PRIMAPORE 60MM X 83MM 3S","531:
+                  This claim line has been reversed","-4.89","-4.89","-4.89","","","READYTOPAY"
+"DRS SIDDI GANIE INCORPORATED","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","299.39","2024-07-04","8559305137","0109:  At hospital or nursing home","Not available","427.7","299.39","299.39","","","READYTOPAY"
+"Mrs LEANDI DALING","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","522.3","0","2024-07-01","8554345221","501: Treatment in nursing home or facilities","Not available","139.3","139.3","0","0","0","REJECTED"
+"Mrs LEANDI DALING","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","522.3","0","2024-07-01","8554345221","201: Observation and screening.","Not available","104.6","104.6","0","0","0","REJECTED"
+"Mrs LEANDI DALING","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","522.3","0","2024-07-01","8554345221","311: On level two (30 minutes).","Not available","278.4","278.4","0","0","0","REJECTED"
+"DRS SIDDI GANIE INCORPORATED","WINNIEFRIDA ZANELE ZULU","SISANDA BANDILE ZULU","02","active","427.7","299.39","2024-07-02","8559305135","0109:  At hospital or nursing home","Not available","427.7","299.39","299.39","","","READYTOPAY"
